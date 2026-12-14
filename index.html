@@ -195,10 +195,15 @@
         </p>
         <div class="state-pills" id="state-pills">
           <button data-state="wave" class="active">Wave</button>
-          <button data-state="happy">Happy Idle</button>
+          <button data-state="happy">Happy</button>
           <button data-state="celebrate">Celebrate</button>
           <button data-state="thinking">Thinking</button>
           <button data-state="concerned">Concerned</button>
+          <button data-state="love">Love</button>
+          <button data-state="surprised">Surprised</button>
+          <button data-state="sleep">Sleep</button>
+          <button data-state="cool">Cool</button>
+          <button data-state="loading">Running</button>
         </div>
         <pre id="snippet">&lt;!-- Standalone SVG --&gt;
 &lt;img src="./svg/ody-wave.svg" width="180" alt="Ody waving" /&gt;
@@ -234,6 +239,31 @@
         <div class="card-label">Concerned</div>
         <div class="card-sub">Errors &amp; warnings</div>
       </div>
+      <div class="card" data-state="love">
+        <ody-mascot state="love" size="145"></ody-mascot>
+        <div class="card-label">Love</div>
+        <div class="card-sub">Likes &amp; thank-you</div>
+      </div>
+      <div class="card" data-state="surprised">
+        <ody-mascot state="surprised" size="145"></ody-mascot>
+        <div class="card-label">Surprised</div>
+        <div class="card-sub">Alerts &amp; announcements</div>
+      </div>
+      <div class="card" data-state="sleep">
+        <ody-mascot state="sleep" size="145"></ody-mascot>
+        <div class="card-label">Sleep</div>
+        <div class="card-sub">Offline &amp; maintenance</div>
+      </div>
+      <div class="card" data-state="cool">
+        <ody-mascot state="cool" size="145"></ody-mascot>
+        <div class="card-label">Cool</div>
+        <div class="card-sub">Pro &amp; all-set states</div>
+      </div>
+      <div class="card" data-state="loading">
+        <ody-mascot state="loading" size="145"></ody-mascot>
+        <div class="card-label">Running / Loading</div>
+        <div class="card-sub">Progress &amp; uploads</div>
+      </div>
     </section>
   </div>
 
@@ -260,6 +290,26 @@
       concerned: {
         title: 'Concerned (Warning / Error)',
         desc: 'Defensive huddle pulling the shield closer, subtle nervous shiver, glancing eyes, and a looping sweat drop. Great for error states, form warnings, or 404 pages.',
+      },
+      love: {
+        title: 'Love (Gratitude / Like)',
+        desc: 'Pulsing heart eyes, joyful buoyant sway, and floating hearts rising overhead. Ideal for favorites, thank-you confirmations, and positive feedback.',
+      },
+      surprised: {
+        title: 'Surprised (Alert / New)',
+        desc: 'Snappy startle hop with wide eyes, arched brows, open O-mouth, and popping exclamation marks. Great for "What’s new" callouts and announcements.',
+      },
+      sleep: {
+        title: 'Sleep (Offline / Idle)',
+        desc: 'Slow calming 4.2s breathing loop with peaceful closed eyes, gentle nod, and floating Zzz letters. Ideal for offline, maintenance, or idle states.',
+      },
+      cool: {
+        title: 'Cool (Confident / Pro)',
+        desc: 'Sleek dark-navy shades with an animated light sheen sweeping across the lenses, confident nod, and smirk. Great for Pro upgrades or "You’re all set!" screens.',
+      },
+      loading: {
+        title: 'Running / Loading (In-Progress)',
+        desc: 'Smooth 2-leg running cycle with counter-swinging shield and spear arms, energetic forward lean, rhythmic bounce, and speed lines. Built for progress bars and uploads.',
       },
     };
 
