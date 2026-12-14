@@ -357,7 +357,7 @@ const ANIMATION_CSS = `
     transform-origin: center;
   }
 
-  /* Hide inactive faces & effects */
+  /* Hide inactive faces and effects */
   .ody-face,
   .ody-fx-celebrate,
   .ody-fx-thinking,
@@ -715,7 +715,7 @@ for (const state of STATES) {
   const uid = `ody-${state}`;
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -36 492 544" width="492" height="544" class="ody-svg ody-state-${state}" role="img" aria-label="Ody mascot ${state} animation">
-  <style>${ANIMATION_CSS}</style>
+  <style><![CDATA[${ANIMATION_CSS}]]></style>
   ${buildOdyRig(uid)}
 </svg>
 `;

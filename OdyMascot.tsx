@@ -57,7 +57,7 @@ const STYLE_TEXT = `
     transform-origin: center;
   }
 
-  /* Hide inactive faces & effects */
+  /* Hide inactive faces and effects */
   .ody-face,
   .ody-fx-celebrate,
   .ody-fx-thinking,

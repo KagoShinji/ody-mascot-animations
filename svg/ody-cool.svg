@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -36 492 544" width="492" height="544" class="ody-svg ody-state-cool" role="img" aria-label="Ody mascot cool animation">
-  <style>
+  <style><![CDATA[
   .ody-svg { overflow: visible; }
   .ody-character { transform-origin: 243px 478px; }
   .ody-upper { transform-origin: 243px 426px; }
@@ -30,7 +30,7 @@
     transform-origin: center;
   }
 
-  /* Hide inactive faces & effects */
+  /* Hide inactive faces and effects */
   .ody-face,
   .ody-fx-celebrate,
   .ody-fx-thinking,
@@ -381,7 +381,7 @@
   @media (prefers-reduced-motion: reduce) {
     .ody-svg * { animation: none !important; }
   }
-</style>
+]]></style>
   
   <defs>
     <clipPath id="ody-cool-cream-clip">
