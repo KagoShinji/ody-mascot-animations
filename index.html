@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ody Mascot — Animated Web Assets</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #152839;
+      --muted: #5a6b7c;
+      --accent: #ff6f07;
+      --border: #e3e7ec;
+    }
+    [data-theme="dark"] {
+      --bg: #0f1923;
+      --surface: #172432;
+      --text: #f9f8f3;
+      --muted: #93a6b8;
+      --border: #24374b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.25s, color 0.25s;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    button {
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    button:hover { border-color: var(--accent); }
+    button.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    /* Stage */
+    .stage-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    @media (max-width: 780px) {
+      .stage-card { grid-template-columns: 1fr; }
+    }
+    .stage-preview {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 320px;
+      border-radius: 16px;
+      background: radial-gradient(circle at 50% 60%, rgba(255, 111, 7, 0.08), transparent 65%);
+      position: relative;
+    }
+    .stage-hint {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .state-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 18px;
+    }
+    .meta-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+    .meta-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    pre {
+      margin: 16px 0 0;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #101c28;
+      color: #e9eff5;
+      font-size: 12.5px;
+      line-height: 1.55;
+      overflow-x: auto;
+    }
+
+    /* All 5 grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 14px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 24px rgba(21, 40, 57, 0.08);
+    }
+    .card.active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(255, 111, 7, 0.25);
+    }
+    .card-label {
+      margin-top: 8px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .card-sub {
+      margin-top: 2px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Ody Mascot Animations</h1>
+        <p class="subtitle">Smooth 60fps vector animations for web apps — zero dependencies, crisp at any resolution.</p>
+      </div>
+      <div class="controls">
+        <button id="btn-pause">Pause</button>
+        <button id="btn-theme">Dark Mode</button>
+      </div>
+    </header>
+
+    <section class="stage-card">
+      <div class="stage-preview">
+        <ody-mascot id="hero-ody" state="wave" size="240" interactive></ody-mascot>
+        <div class="stage-hint">Click Ody to trigger an interactive wave / celebrate</div>
+      </div>
+      <div>
+        <h2 class="meta-title" id="state-title">Wave (Greeting)</h2>
+        <p class="meta-desc" id="state-desc">
+          Friendly shoulder-pivoted wave with spear follow-through, body lean, crest sway, and a cheerful mid-wave blink. Ideal for onboarding, welcome banners, and chat greetings.
+        </p>
+        <div class="state-pills" id="state-pills">
+          <button data-state="wave" class="active">Wave</button>
+          <button data-state="happy">Happy Idle</button>
+          <button data-state="celebrate">Celebrate</button>
+          <button data-state="thinking">Thinking</button>
+          <button data-state="concerned">Concerned</button>
+        </div>
+        <pre id="snippet">&lt;!-- Standalone SVG --&gt;
+&lt;img src="./svg/ody-wave.svg" width="180" alt="Ody waving" /&gt;
+
+&lt;!-- Interactive Web Component --&gt;
+&lt;ody-mascot state="wave" size="180" interactive&gt;&lt;/ody-mascot&gt;</pre>
+      </div>
+    </section>
+
+    <section class="grid" id="all-grid">
+      <div class="card active" data-state="wave">
+        <ody-mascot state="wave" size="145"></ody-mascot>
+        <div class="card-label">Wave</div>
+        <div class="card-sub">Onboarding &amp; greetings</div>
+      </div>
+      <div class="card" data-state="happy">
+        <ody-mascot state="happy" size="145"></ody-mascot>
+        <div class="card-label">Happy Idle</div>
+        <div class="card-sub">Default breathing &amp; blink</div>
+      </div>
+      <div class="card" data-state="celebrate">
+        <ody-mascot state="celebrate" size="145"></ody-mascot>
+        <div class="card-label">Celebrate</div>
+        <div class="card-sub">Success &amp; milestones</div>
+      </div>
+      <div class="card" data-state="thinking">
+        <ody-mascot state="thinking" size="145"></ody-mascot>
+        <div class="card-label">Thinking</div>
+        <div class="card-sub">Loading &amp; AI processing</div>
+      </div>
+      <div class="card" data-state="concerned">
+        <ody-mascot state="concerned" size="145"></ody-mascot>
+        <div class="card-label">Concerned</div>
+        <div class="card-sub">Errors &amp; warnings</div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module">
+    import './ody-mascot.js';
+
+    const META = {
+      wave: {
+        title: 'Wave (Greeting)',
+        desc: 'Friendly shoulder-pivoted wave with spear follow-through, body lean, crest sway, and a cheerful mid-wave blink. Ideal for onboarding, welcome banners, and chat greetings.',
+      },
+      happy: {
+        title: 'Happy Idle (Breathing)',
+        desc: 'Organic breathing squash-and-stretch with feet grounded, gentle crest breeze, and a natural eye blink. Great for default app headers and empty states.',
+      },
+      celebrate: {
+        title: 'Celebrate (Jump & Cheer)',
+        desc: 'Anticipation crouch into an energetic jump with spear thrust, shield lift, leg kick, soft landing squash, and popping sparkles. Perfect for success screens and achievements.',
+      },
+      thinking: {
+        title: 'Thinking (Loading)',
+        desc: 'Contemplative head tilt, scanning eyes, raised eyebrow, subtle right-foot tap, and pulsing thought dots. Great for AI responses or loading indicators.',
+      },
+      concerned: {
+        title: 'Concerned (Warning / Error)',
+        desc: 'Defensive huddle pulling the shield closer, subtle nervous shiver, glancing eyes, and a looping sweat drop. Great for error states, form warnings, or 404 pages.',
+      },
+    };
+
+    const hero = document.getElementById('hero-ody');
+    const titleEl = document.getElementById('state-title');
+    const descEl = document.getElementById('state-desc');
+    const snippetEl = document.getElementById('snippet');
+    const pills = document.querySelectorAll('#state-pills button');
+    const cards = document.querySelectorAll('#all-grid .card');
+
+    function setState(state) {
+      hero.state = state;
+      titleEl.textContent = META[state].title;
+      descEl.textContent = META[state].desc;
+      snippetEl.textContent =
+`<!-- Standalone SVG -->
+<img src="./svg/ody-${state}.svg" width="180" alt="Ody ${state}" />
+
+<!-- Interactive Web Component -->
+<ody-mascot state="${state}" size="180" interactive></ody-mascot>`;
+      pills.forEach(b => b.classList.toggle('active', b.dataset.state === state));
+      cards.forEach(c => c.classList.toggle('active', c.dataset.state === state));
+    }
+
+    pills.forEach(b => b.addEventListener('click', () => setState(b.dataset.state)));
+    cards.forEach(c => c.addEventListener('click', () => setState(c.dataset.state)));
+
+    const btnPause = document.getElementById('btn-pause');
+    let paused = false;
+    btnPause.addEventListener('click', () => {
+      paused = !paused;
+      btnPause.textContent = paused ? 'Resume' : 'Pause';
+      document.querySelectorAll('ody-mascot').forEach(el => {
+        if (paused) el.setAttribute('paused', '');
+        else el.removeAttribute('paused');
+      });
+    });
+
+    const btnTheme = document.getElementById('btn-theme');
+    btnTheme.addEventListener('click', () => {
+      const dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? '' : 'dark';
+      btnTheme.textContent = dark ? 'Dark Mode' : 'Light Mode';
+    });
+  </script>
+</body>
+</html>

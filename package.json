@@ -1,0 +1,30 @@
+{
+  "name": "ody-mascot-animations",
+  "version": "1.0.0",
+  "description": "Smooth, resolution-independent 60fps animated SVG mascot (Ody) for web apps — standalone SVGs, Web Component, and React/TSX component.",
+  "type": "module",
+  "main": "./ody-mascot.js",
+  "exports": {
+    ".": "./ody-mascot.js",
+    "./react": "./OdyMascot.tsx",
+    "./svg/*": "./svg/*"
+  },
+  "files": [
+    "ody-mascot.js",
+    "OdyMascot.tsx",
+    "svg",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "npx --yes serve ."
+  },
+  "keywords": [
+    "mascot",
+    "ody",
+    "svg",
+    "animation",
+    "web-component",
+    "react"
+  ]
+}
