@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" class="od-svg od-anim-fav-sail" role="img" aria-label="Odyssey Favicon / Compact Sail">
+  <style><![CDATA[
+  .od-svg { overflow: visible; }
+  .od-unit-o { transform-origin: 368px 515px; }
+  .od-unit-d { transform-origin: 600px 515px; }
+  .od-unit-c { transform-origin: 832px 515px; }
+  .od-mast { transform-origin: 561px 638px; }
+  .od-sail-wing { transform-origin: 577px 511px; }
+  .od-fav-d { transform-origin: 600px 515px; }
+  .od-fav-mast { transform-origin: 561px 656px; }
+  .od-fav-sail { transform-origin: 572px 512px; }
+  .od-squircle-wrap { transform-origin: 512px 512px; }
+  .od-fav-wrap { transform-origin: 256px 256px; }
+
+  /* 1. APP ICON PULSE (Ambient maritime sail billow + orange rim shimmer + glass sheen) */
+  .od-anim-app-pulse .od-sail-wing { animation: od-sail-billow 3.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+  .od-anim-app-pulse .od-rim-o { animation: ody-rim-shimmer 3.2s ease-in-out infinite 0s; }
+  .od-anim-app-pulse .od-rim-d { animation: ody-rim-shimmer 3.2s ease-in-out infinite 0.22s; }
+  .od-anim-app-pulse .od-rim-c { animation: ody-rim-shimmer 3.2s ease-in-out infinite 0.44s; }
+  .od-anim-app-pulse .od-sheen { animation: od-sheen-sweep 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+
+  @keyframes od-sail-billow {
+    0%, 100% { transform: scaleX(1) skewY(0deg); }
+    45%      { transform: scaleX(1.075) skewY(-2.4deg) translateX(2px); }
+    72%      { transform: scaleX(0.97) skewY(1.2deg); }
+  }
+  @keyframes ody-rim-shimmer {
+    0%, 100% { opacity: 1; }
+    35%      { opacity: 0.62; }
+    65%      { opacity: 1; }
+  }
+  @keyframes od-sheen-sweep {
+    0%, 58%  { transform: translateX(-1150px) skewX(-24deg); opacity: 0; }
+    65%      { opacity: 0.16; }
+    92%      { transform: translateX(1350px) skewX(-24deg); opacity: 0.16; }
+    100%     { transform: translateX(1450px) skewX(-24deg); opacity: 0; }
+  }
+
+  /* 2. APP ICON INTRO (Sleek splash reveal: squircle -> O-D-C cascade -> sail unfurl) */
+  .od-anim-app-intro .od-squircle-wrap { animation: od-squircle-in 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .od-anim-app-intro .od-unit-o { animation: od-letter-cascade 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.08s; }
+  .od-anim-app-intro .od-unit-d { animation: od-letter-cascade 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.16s; }
+  .od-anim-app-intro .od-unit-c { animation: od-letter-cascade 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.24s; }
+  .od-anim-app-intro .od-mast { animation: od-mast-rise 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .od-anim-app-intro .od-sail-wing { animation: od-sail-unfurl 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .od-anim-app-intro .od-sheen { animation: od-sheen-intro 3.4s ease-out infinite; }
+
+  @keyframes od-squircle-in {
+    0%       { transform: scale(0.86); opacity: 0; }
+    16%, 88% { transform: scale(1); opacity: 1; }
+    100%     { transform: scale(0.96); opacity: 0; }
+  }
+  @keyframes od-letter-cascade {
+    0%, 6%   { transform: translateY(38px) scale(0.9); opacity: 0; }
+    24%, 86% { transform: translateY(0) scale(1); opacity: 1; }
+    98%, 100%{ transform: translateY(-10px) scale(0.97); opacity: 0; }
+  }
+  @keyframes od-mast-rise {
+    0%, 16%  { transform: scaleY(0); opacity: 0; }
+    32%, 86% { transform: scaleY(1); opacity: 1; }
+    98%, 100%{ transform: scaleY(1); opacity: 0; }
+  }
+  @keyframes od-sail-unfurl {
+    0%, 24%  { transform: scaleX(0) skewY(4deg); opacity: 0; }
+    42%      { transform: scaleX(1.06) skewY(-2deg); opacity: 1; }
+    54%, 86% { transform: scaleX(1) skewY(0deg); opacity: 1; }
+    98%, 100%{ transform: scaleX(1); opacity: 0; }
+  }
+  @keyframes od-sheen-intro {
+    0%, 44%  { transform: translateX(-1150px) skewX(-24deg); opacity: 0; }
+    52%      { opacity: 0.18; }
+    74%      { transform: translateX(1350px) skewX(-24deg); opacity: 0.18; }
+    80%, 100%{ transform: translateX(1450px) skewX(-24deg); opacity: 0; }
+  }
+
+  /* 3. FAVICON SAIL (Compact icon & mobile loader: billowing sail + gentle buoyancy) */
+  .od-anim-fav-sail .od-fav-sail { animation: od-fav-billow 2.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+  .od-anim-fav-sail .od-fav-d { animation: od-fav-buoy 2.4s ease-in-out infinite; }
+  .od-anim-fav-sail .od-fav-sheen { animation: od-fav-sheen 2.4s ease-in-out infinite; }
+
+  @keyframes od-fav-billow {
+    0%, 100% { transform: scaleX(1) skewY(0deg); }
+    45%      { transform: scaleX(1.09) skewY(-3deg) translateX(2px); }
+    75%      { transform: scaleX(0.96) skewY(1.4deg); }
+  }
+  @keyframes od-fav-buoy {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-7px); }
+  }
+  @keyframes od-fav-sheen {
+    0%, 55%  { transform: translateX(-600px) skewX(-24deg); opacity: 0; }
+    64%      { opacity: 0.16; }
+    92%      { transform: translateX(700px) skewX(-24deg); opacity: 0.16; }
+    100%     { transform: translateX(760px) skewX(-24deg); opacity: 0; }
+  }
+
+  /* 4. MONOGRAM LOADER (Rhythmic O -> D -> C wave + sailing breeze) */
+  .od-anim-mono-loader .od-unit-o { animation: od-wave-lift 1.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite 0s; }
+  .od-anim-mono-loader .od-unit-d { animation: od-wave-lift 1.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite 0.16s; }
+  .od-anim-mono-loader .od-unit-c { animation: od-wave-lift 1.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite 0.32s; }
+  .od-anim-mono-loader .od-sail-wing { animation: od-sail-billow 1.8s ease-in-out infinite 0.16s; }
+  .od-anim-mono-loader .od-rim-o { animation: od-loader-rim 1.8s ease-in-out infinite 0s; }
+  .od-anim-mono-loader .od-rim-d { animation: od-loader-rim 1.8s ease-in-out infinite 0.16s; }
+  .od-anim-mono-loader .od-rim-c { animation: od-loader-rim 1.8s ease-in-out infinite 0.32s; }
+
+  @keyframes od-wave-lift {
+    0%, 100% { transform: translateY(0) scale(1); }
+    35%      { transform: translateY(-24px) scale(1.025); }
+    70%      { transform: translateY(3px) scale(0.992); }
+  }
+  @keyframes od-loader-rim {
+    0%, 100% { opacity: 0.82; }
+    35%      { opacity: 1; }
+    70%      { opacity: 0.72; }
+  }
+
+  /* 5. MONOGRAM REVEAL (Staggered architectural assemble + sail unfurl) */
+  .od-anim-mono-reveal .od-unit-o { animation: od-letter-cascade 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite 0s; }
+  .od-anim-mono-reveal .od-unit-d { animation: od-letter-cascade 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.10s; }
+  .od-anim-mono-reveal .od-unit-c { animation: od-letter-cascade 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.20s; }
+  .od-anim-mono-reveal .od-mast { animation: od-mast-rise 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .od-anim-mono-reveal .od-sail-wing { animation: od-sail-unfurl 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+  /* 6. HORIZONTAL INTRO (Monogram assemble + clipped wordmark glide-in) */
+  .od-anim-horiz-intro .od-unit-o { animation: od-letter-cascade 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite 0s; }
+  .od-anim-horiz-intro .od-unit-d { animation: od-letter-cascade 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.08s; }
+  .od-anim-horiz-intro .od-unit-c { animation: od-letter-cascade 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.16s; }
+  .od-anim-horiz-intro .od-mast { animation: od-mast-rise 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .od-anim-horiz-intro .od-sail-wing { animation: od-sail-unfurl 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .od-anim-horiz-intro .od-wordmark-h { animation: od-wordmark-slide-h 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+  @keyframes od-wordmark-slide-h {
+    0%, 20%  { transform: translateX(-110px); opacity: 0; }
+    42%, 86% { transform: translateX(0); opacity: 1; }
+    98%, 100%{ transform: translateX(24px); opacity: 0; }
+  }
+
+  /* 7. STACKED INTRO (Monogram assemble + wordmark rise from baseline) */
+  .od-anim-stack-intro .od-unit-o { animation: od-letter-cascade 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite 0s; }
+  .od-anim-stack-intro .od-unit-d { animation: od-letter-cascade 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.08s; }
+  .od-anim-stack-intro .od-unit-c { animation: od-letter-cascade 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.16s; }
+  .od-anim-stack-intro .od-mast { animation: od-mast-rise 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .od-anim-stack-intro .od-sail-wing { animation: od-sail-unfurl 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .od-anim-stack-intro .od-wordmark-s { animation: od-wordmark-rise-s 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+  @keyframes od-wordmark-rise-s {
+    0%, 22%  { transform: translateY(48px); opacity: 0; }
+    44%, 86% { transform: translateY(0); opacity: 1; }
+    98%, 100%{ transform: translateY(16px); opacity: 0; }
+  }
+
+  .od-paused * { animation-play-state: paused !important; }
+  @media (prefers-reduced-motion: reduce) {
+    .od-svg * { animation: none !important; }
+  }
+]]></style>
+  
+      <defs>
+        <clipPath id="od-favicon-sail-fav"><rect width="512" height="512" rx="113"/></clipPath>
+      </defs>
+      <g class="od-fav-wrap" clip-path="url(#od-favicon-sail-fav)">
+        <rect width="512" height="512" rx="113" fill="#152839"/>
+        <g transform="translate(-273.07 -198.12) scale(0.8818)">
+          <g class="od-fav-d">
+            <path fill="#F9F8F3" fill-rule="evenodd" d="M528 335 H608 A128 128 0 0 1 736 463 V567 A128 128 0 0 1 608 695 H528 A64 64 0 0 1 464 631 V399 A64 64 0 0 1 528 335 Z M528 375 H608 A88 88 0 0 1 696 463 V567 A88 88 0 0 1 608 655 H528 A24 24 0 0 1 504 631 V399 A24 24 0 0 1 528 375 Z"/>
+            <path class="od-fav-mast" fill="#FF6F07" d="M550.1 393.0 H572.1 V656.0 H550.1 Z"/>
+            <path class="od-fav-sail" fill="#FF6F07" d="M572.1 409.0 C648.9 459.4 673.0 554.6 646.1 615.0 H572.1 Z"/>
+          </g>
+        </g>
+        <rect class="od-fav-sheen" x="0" y="-60" width="120" height="632" fill="#FFFFFF" opacity="0"/>
+      </g>
+</svg>

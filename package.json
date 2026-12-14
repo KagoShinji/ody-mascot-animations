@@ -1,28 +1,36 @@
 {
   "name": "ody-mascot-animations",
-  "version": "1.0.0",
-  "description": "Smooth, resolution-independent 60fps animated SVG mascot (Ody) for web apps — standalone SVGs, Web Component, and React/TSX component.",
+  "version": "2.0.0",
+  "description": "Odyssey 60fps animated SVG, Lottie & HD video suite — Ody Mascot (10 expressions) + Odyssey Brand Icons & Logos (11 variants) for Web, Mobile, and Social Media.",
   "type": "module",
   "main": "./ody-mascot.js",
   "exports": {
     ".": "./ody-mascot.js",
     "./react": "./OdyMascot.tsx",
-    "./svg/*": "./svg/*"
+    "./svg/*": "./svg/*",
+    "./icons": "./icons/odyssey-icon.js",
+    "./icons/react": "./icons/OdysseyIcon.tsx",
+    "./icons/svg/*": "./icons/svg/*",
+    "./icons/lottie/*": "./icons/lottie/*"
   },
   "files": [
     "ody-mascot.js",
     "OdyMascot.tsx",
     "svg",
+    "icons",
     "README.md"
   ],
   "scripts": {
-    "build": "node build.mjs",
+    "build": "node build.mjs && node icons/build.mjs",
     "preview": "npx --yes serve ."
   },
   "keywords": [
-    "mascot",
+    "odyssey",
     "ody",
+    "mascot",
+    "brand-icons",
     "svg",
+    "lottie",
     "animation",
     "web-component",
     "react"

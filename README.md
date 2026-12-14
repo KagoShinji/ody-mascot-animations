@@ -1,17 +1,18 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/svg/ody-wave.svg?v=2" width="180" alt="Ody mascot waving" />
-  <h1>Ody Mascot Animations</h1>
+  <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/svg/ody-wave.svg?v=2" width="150" alt="Ody mascot waving" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-app-icon-pulse.svg" width="125" alt="Odyssey app icon" />
+  <h1>Odyssey Motion Assets — Ody Mascot &amp; Brand Icons</h1>
   <p>
-    Smooth, resolution-independent <strong>60fps animated SVG</strong> mascot assets for web apps.<br />
-    Zero dependencies · 10 expressive states · Standalone SVGs, Web Component &amp; React/TSX.
+    Smooth, resolution-independent <strong>60fps animations</strong> for <strong>Web Apps</strong> (SVG, Web Components, React), <strong>Mobile Apps</strong> (Lottie JSON), and <strong>Social Media Video Editing</strong> (Transparent WebM &amp; Green-Screen MP4).
   </p>
 </div>
 
 ---
 
-## Live Expression Gallery
+## 1. Ody Mascot — Live Expression Gallery (10 States)
 
-All 10 animations below are pure vector SVGs rendered live directly from `./svg/`:
+Pure 60fps vector SVGs from [`./svg/`](./svg/):
 
 <table>
   <tr>
@@ -72,79 +73,149 @@ All 10 animations below are pure vector SVGs rendered live directly from `./svg/
 
 ---
 
-## Brand Color Palette
+## 2. Odyssey Brand Icons &amp; Logos — Live Gallery (11 Variants)
 
-Every vector asset uses Ody's exact sampled palette so animations blend seamlessly with your brand UI:
+Sleek, architectural 60fps brand icon &amp; logo motion built from the official Odyssey vector masters in [`./icons/svg/`](./icons/svg/) (includes both light and `-dark` reverse variants):
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-app-icon-pulse.svg" width="115" alt="App Icon Pulse" /><br />
+      <strong><code>app-icon-pulse</code></strong><br />
+      <sub>Ambient sail billow &amp; glass sheen</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-app-icon-intro.svg" width="115" alt="App Icon Intro" /><br />
+      <strong><code>app-icon-intro</code></strong><br />
+      <sub>App launch &amp; splash reveal</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-favicon-sail.svg" width="105" alt="Favicon Sail" /><br />
+      <strong><code>favicon-sail</code></strong><br />
+      <sub>Compact badge &amp; mobile loader</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-monogram-loader.svg#gh-light-mode-only" width="155" alt="Monogram Loader" />
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-monogram-loader-dark.svg#gh-dark-mode-only" width="155" alt="Monogram Loader Dark" /><br />
+      <strong><code>monogram-loader</code></strong><br />
+      <sub>O-D-C wave loader (light &amp; <code>-dark</code>)</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-monogram-reveal.svg#gh-light-mode-only" width="155" alt="Monogram Reveal" />
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-monogram-reveal-dark.svg#gh-dark-mode-only" width="155" alt="Monogram Reveal Dark" /><br />
+      <strong><code>monogram-reveal</code></strong><br />
+      <sub>Staggered assemble + sail unfurl (light &amp; <code>-dark</code>)</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-stacked-intro.svg#gh-light-mode-only" width="135" alt="Stacked Intro" />
+      <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-stacked-intro-dark.svg#gh-dark-mode-only" width="135" alt="Stacked Intro Dark" /><br />
+      <strong><code>stacked-intro</code></strong><br />
+      <sub>Mobile splash &amp; Reels/TikTok end card (light &amp; <code>-dark</code>)</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-horizontal-intro.svg#gh-light-mode-only" width="440" alt="Horizontal Logo Intro" />
+  <img src="https://raw.githubusercontent.com/KagoShinji/ody-mascot-animations/main/icons/svg/odyssey-horizontal-intro-dark.svg#gh-dark-mode-only" width="440" alt="Horizontal Logo Intro Dark" /><br />
+  <strong><code>horizontal-intro</code></strong> &amp; <strong><code>horizontal-intro-dark</code></strong> — Website headers, lower-thirds &amp; YouTube intros
+</p>
+
+---
+
+## Brand Color Palette
 
 | Token | Color | Hex Code | Usage |
 | :--- | :---: | :--- | :--- |
-| **Ody Navy** | ![#152839](https://placehold.co/18x18/152839/152839.png) | `#152839` | Outer capsule body, mast, spear shaft, shield rim, eyes, brows, shades, meander key |
-| **Ody Orange** | ![#ff6f07](https://placehold.co/18x18/ff6f07/ff6f07.png) | `#ff6f07` | Inner capsule ring, crest sail, spearhead, belt band, sandal straps, hearts, sparkles |
-| **Ody Cream** | ![#f9f8f3](https://placehold.co/18x18/f9f8f3/f9f8f3.png) | `#f9f8f3` | Face &amp; torso fill, shield inner disc |
-| **Blush Peach** | ![#fbc8a0](https://placehold.co/18x18/fbc8a0/fbc8a0.png) | `#fbc8a0` | Cheek blush &amp; floating heart accent |
-| **Sweat Blue** | ![#8fb8e0](https://placehold.co/18x18/8fb8e0/8fb8e0.png) | `#8fb8e0` | Animated sweat drop (`concerned`) |
+| **Odyssey Navy** | ![#152839](https://placehold.co/18x18/152839/152839.png) | `#152839` | Squircle icon background, Ody body/spear/eyes, light-mode monogram &amp; wordmark |
+| **Voyage Orange** | ![#FF6F07](https://placehold.co/18x18/FF6F07/FF6F07.png) | `#FF6F07` | Inner letter rims, billowing sail, crest, spearhead, belt, sparkles, hearts |
+| **Warm White** | ![#F9F8F3](https://placehold.co/18x18/F9F8F3/F9F8F3.png) | `#F9F8F3` | Dark-mode / reverse monogram &amp; wordmark, Ody face/torso, shield center |
+| **Blush Peach** | ![#FBC8A0](https://placehold.co/18x18/FBC8A0/FBC8A0.png) | `#FBC8A0` | Ody cheek blush &amp; floating heart accent |
+| **Sweat Blue** | ![#8FB8E0](https://placehold.co/18x18/8FB8E0/8FB8E0.png) | `#8FB8E0` | Ody animated sweat drop (`concerned`) |
 
 ---
 
-## Quick Start for Web Apps
+## Quick Start — Web App Development
 
-### 1. Standalone Animated SVG (Zero JS)
-Drop any file from `./svg/` straight into an `<img>` tag or CSS background:
+### Standalone Animated SVGs (Zero JS)
 ```html
+<!-- Ody Mascot -->
 <img src="./svg/ody-wave.svg" width="180" alt="Ody waving" />
+
+<!-- Odyssey Brand Icons & Logos -->
+<img src="./icons/svg/odyssey-app-icon-pulse.svg" width="96" alt="Odyssey" />
+<img src="./icons/svg/odyssey-monogram-loader.svg" width="140" alt="Loading" />
 ```
 
-### 2. Web Component (Vanilla HTML, Vue, Svelte, Astro)
+### Web Components (HTML, Vue, Svelte, Astro)
 ```html
 <script type="module" src="./ody-mascot.js"></script>
+<script type="module" src="./icons/odyssey-icon.js"></script>
+
 <ody-mascot state="wave" size="200" interactive></ody-mascot>
+<odyssey-icon variant="monogram-loader" size="160"></odyssey-icon>
 ```
 
-Switch states dynamically in JavaScript:
-```js
-const ody = document.querySelector('ody-mascot');
-ody.state = 'loading';            // switch permanently
-ody.trigger('celebrate', 2200);   // play temporarily, then revert
-```
-
-### 3. React / Next.js / TypeScript
+### React / Next.js / TypeScript
 ```tsx
 import { OdyMascot } from './OdyMascot';
+import { OdysseyIcon } from './icons/OdysseyIcon';
 
-export function WelcomeBanner() {
-  return <OdyMascot state="wave" size={180} />;
+export function Hero() {
+  return (
+    <>
+      <OdysseyIcon variant="horizontal-intro" size={260} />
+      <OdyMascot state="wave" size={180} />
+    </>
+  );
 }
 ```
 
-Available `state` values:
-`'wave' | 'happy' | 'celebrate' | 'thinking' | 'concerned' | 'love' | 'surprised' | 'sleep' | 'cool' | 'loading'`
+---
+
+## Quick Start — Mobile Development (iOS, Android, React Native, Flutter)
+
+Native 60fps **Lottie JSON** icon animations live in [`./icons/lottie/`](./icons/lottie/):
+- `icons/lottie/odyssey-favicon-sail.json` (512×512 @ 60fps)
+- `icons/lottie/odyssey-monogram-loader.json` (784×448 @ 60fps, light)
+- `icons/lottie/odyssey-monogram-loader-dark.json` (784×448 @ 60fps, dark)
+
+```tsx
+// React Native (lottie-react-native)
+import LottieView from 'lottie-react-native';
+
+<LottieView
+  source={require('./icons/lottie/odyssey-favicon-sail.json')}
+  autoPlay
+  loop
+  style={{ width: 96, height: 96 }}
+/>
+```
+Works identically with `lottie-ios` (SwiftUI), `lottie-compose` (Android Jetpack Compose), and `lottie` (Flutter).
 
 ---
 
-## Social Media & Video Editing Assets (1080×1080 @ 60fps)
+## Social Media &amp; Video Editing Assets (60fps HD)
 
-All 10 animations are pre-rendered as exact seamless **60fps looping HD videos** (`1080×1080`, ground shadow removed for clean compositing) in two ready-to-edit formats:
+All **10 Ody Mascot animations** and **11 Odyssey Brand Icon &amp; Logo animations** are pre-rendered as exact seamless **60fps looping HD videos** (`1080×1080` square, plus `1920×1080` Full HD for horizontal lockups):
 
-| Format | Folder | Codec / Spec | Best For |
-| :--- | :--- | :--- | :--- |
-| **Transparent WebM** | [`./video/transparent-webm/`](./video/transparent-webm/) | VP9 + Alpha (`yuva420p`), 1080×1080 @ 60fps | CapCut Desktop, DaVinci Resolve, OBS / Streamlabs, After Effects, `<video>` overlays (zero keying needed) |
-| **Green Screen MP4** | [`./video/green-screen-mp4/`](./video/green-screen-mp4/) | H.264 (`yuv420p`) on `#00ff00`, 1080×1080 @ 60fps | CapCut Mobile, Premiere Pro, Final Cut Pro, Canva, Instagram Reels / TikTok / Shorts editors (apply Chroma Key — Ody has zero green pixels for razor-sharp keying) |
+| Pack | Transparent WebM (VP9 + Alpha) | Green Screen MP4 (`#00ff00` H.264) |
+| :--- | :--- | :--- |
+| **Ody Mascot (10 states)** | [`./video/transparent-webm/`](./video/transparent-webm/) | [`./video/green-screen-mp4/`](./video/green-screen-mp4/) |
+| **Odyssey Icons &amp; Logos (11 variants)** | [`./icons/video/transparent-webm/`](./icons/video/transparent-webm/) | [`./icons/video/green-screen-mp4/`](./icons/video/green-screen-mp4/) |
 
-Every state has a matching file in both folders:
-`ody-wave`, `ody-happy`, `ody-celebrate`, `ody-thinking`, `ody-concerned`, `ody-love`, `ody-surprised`, `ody-sleep`, `ody-cool`, `ody-loading` (`.webm` and `.mp4`).
+- **Transparent WebM (`yuva420p`):** Drop straight into CapCut Desktop, DaVinci Resolve, OBS / Streamlabs, After Effects, or `<video>` overlays (zero keying needed).
+- **Green Screen MP4 (`yuv420p` on `#00ff00`):** Universal for CapCut Mobile, Premiere Pro, Final Cut Pro, Canva, and Instagram Reels / TikTok / Shorts editors (razor-sharp Chroma Key — zero green pixels in the Odyssey palette).
 
 ---
 
-## Local Preview & Customization
+## Local Preview &amp; Customization
 
 ```bash
-# Preview all 10 states in the interactive showcase
-npm run preview
-
-# Edit colors, keyframes, or add states in build.mjs, then regenerate all outputs
-npm run build
+npm run preview   # interactive showcase (index.html & icons/index.html)
+npm run build     # regenerate all mascot & icon SVGs, components, and Lottie JSONs
 ```
 
-## Accessibility
-
-All standalone SVGs and components automatically respect `@media (prefers-reduced-motion: reduce)`.
+All web animations automatically respect `@media (prefers-reduced-motion: reduce)`.
