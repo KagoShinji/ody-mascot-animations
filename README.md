@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./svg/ody-wave.svg" width="180" alt="Ody mascot waving" />
+  <img src="./svg/ody-wave.svg?v=2" width="180" alt="Ody mascot waving" />
   <h1>Ody Mascot Animations</h1>
   <p>
     Smooth, resolution-independent <strong>60fps animated SVG</strong> mascot assets for web apps.<br />
@@ -16,54 +16,54 @@ All 10 animations below are pure vector SVGs rendered live directly from `./svg/
 <table>
   <tr>
     <td align="center" width="20%">
-      <img src="./svg/ody-wave.svg" width="130" alt="Ody Wave" /><br />
+      <img src="./svg/ody-wave.svg?v=2" width="130" alt="Ody Wave" /><br />
       <strong><code>wave</code></strong><br />
       <sub>Onboarding &amp; greetings</sub>
     </td>
     <td align="center" width="20%">
-      <img src="./svg/ody-happy.svg" width="130" alt="Ody Happy" /><br />
+      <img src="./svg/ody-happy.svg?v=2" width="130" alt="Ody Happy" /><br />
       <strong><code>happy</code></strong><br />
       <sub>Default idle &amp; blink</sub>
     </td>
     <td align="center" width="20%">
-      <img src="./svg/ody-celebrate.svg" width="130" alt="Ody Celebrate" /><br />
+      <img src="./svg/ody-celebrate.svg?v=2" width="130" alt="Ody Celebrate" /><br />
       <strong><code>celebrate</code></strong><br />
       <sub>Success &amp; milestones</sub>
     </td>
     <td align="center" width="20%">
-      <img src="./svg/ody-thinking.svg" width="130" alt="Ody Thinking" /><br />
+      <img src="./svg/ody-thinking.svg?v=2" width="130" alt="Ody Thinking" /><br />
       <strong><code>thinking</code></strong><br />
       <sub>AI &amp; pondering states</sub>
     </td>
     <td align="center" width="20%">
-      <img src="./svg/ody-concerned.svg" width="130" alt="Ody Concerned" /><br />
+      <img src="./svg/ody-concerned.svg?v=2" width="130" alt="Ody Concerned" /><br />
       <strong><code>concerned</code></strong><br />
       <sub>Errors &amp; warnings</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="20%">
-      <img src="./svg/ody-love.svg" width="130" alt="Ody Love" /><br />
+      <img src="./svg/ody-love.svg?v=2" width="130" alt="Ody Love" /><br />
       <strong><code>love</code></strong><br />
       <sub>Likes &amp; thank-you</sub>
     </td>
     <td align="center" width="20%">
-      <img src="./svg/ody-surprised.svg" width="130" alt="Ody Surprised" /><br />
+      <img src="./svg/ody-surprised.svg?v=2" width="130" alt="Ody Surprised" /><br />
       <strong><code>surprised</code></strong><br />
       <sub>Alerts &amp; announcements</sub>
     </td>
     <td align="center" width="20%">
-      <img src="./svg/ody-sleep.svg" width="130" alt="Ody Sleep" /><br />
+      <img src="./svg/ody-sleep.svg?v=2" width="130" alt="Ody Sleep" /><br />
       <strong><code>sleep</code></strong><br />
       <sub>Offline &amp; maintenance</sub>
     </td>
     <td align="center" width="20%">
-      <img src="./svg/ody-cool.svg" width="130" alt="Ody Cool" /><br />
+      <img src="./svg/ody-cool.svg?v=2" width="130" alt="Ody Cool" /><br />
       <strong><code>cool</code></strong><br />
       <sub>Pro &amp; all-set states</sub>
     </td>
     <td align="center" width="20%">
-      <img src="./svg/ody-loading.svg" width="130" alt="Ody Loading" /><br />
+      <img src="./svg/ody-loading.svg?v=2" width="130" alt="Ody Loading" /><br />
       <strong><code>loading</code></strong><br />
       <sub>Progress &amp; uploads</sub>
     </td>
