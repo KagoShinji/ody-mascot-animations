@@ -121,6 +121,20 @@ Available `state` values:
 
 ---
 
+## Social Media & Video Editing Assets (1080×1080 @ 60fps)
+
+All 10 animations are pre-rendered as exact seamless **60fps looping HD videos** (`1080×1080`, ground shadow removed for clean compositing) in two ready-to-edit formats:
+
+| Format | Folder | Codec / Spec | Best For |
+| :--- | :--- | :--- | :--- |
+| **Transparent WebM** | [`./video/transparent-webm/`](./video/transparent-webm/) | VP9 + Alpha (`yuva420p`), 1080×1080 @ 60fps | CapCut Desktop, DaVinci Resolve, OBS / Streamlabs, After Effects, `<video>` overlays (zero keying needed) |
+| **Green Screen MP4** | [`./video/green-screen-mp4/`](./video/green-screen-mp4/) | H.264 (`yuv420p`) on `#00ff00`, 1080×1080 @ 60fps | CapCut Mobile, Premiere Pro, Final Cut Pro, Canva, Instagram Reels / TikTok / Shorts editors (apply Chroma Key — Ody has zero green pixels for razor-sharp keying) |
+
+Every state has a matching file in both folders:
+`ody-wave`, `ody-happy`, `ody-celebrate`, `ody-thinking`, `ody-concerned`, `ody-love`, `ody-surprised`, `ody-sleep`, `ody-cool`, `ody-loading` (`.webm` and `.mp4`).
+
+---
+
 ## Local Preview & Customization
 
 ```bash
